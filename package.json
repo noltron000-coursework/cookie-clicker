@@ -1,12 +1,12 @@
 {
 	"name": "final-nolan-kovacik",
 	"version": "0.1.0",
-	"license": "MIT",
 	"private": true,
-	"dependencies": {
-		"react": "^16.8.4",
-		"react-dom": "^16.8.4",
-		"react-scripts": "2.1.6"
+	"license": "MIT",
+	"author": {
+		"name": "Nolan Kovacik",
+		"email": "noltron000@gmail.com",
+		"url": "https://nebuloid.dev/"
 	},
 	"scripts": {
 		"start": "react-scripts start",
@@ -22,5 +22,10 @@
 		"not dead",
 		"not ie <= 11",
 		"not op_mini all"
-	]
+	],
+	"dependencies": {
+		"react": "^16.8.4",
+		"react-dom": "^16.8.4",
+		"react-scripts": "2.1.6"
+	}
 }
